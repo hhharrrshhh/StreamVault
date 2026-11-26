@@ -1,5 +1,5 @@
 
-# stremio-gdrive
+# StreamVault - An addon to stream files from GDrive in Stremio
 
 1. Go to https://console.cloud.google.com/projectcreate
 2. Name the project whatever you want and click create. 
